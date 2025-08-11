@@ -19,7 +19,7 @@ async function start() {
   await connect();
   // start scheduler service
   schedulerService.start();
-  app.listen(port, () => console.log(`App worker listening ${port}`));
+  app.listen(port, () => console.log(`App Started listening ${port}`));
 }
 
 start().catch(err => {

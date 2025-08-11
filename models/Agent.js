@@ -1,11 +1,7 @@
-const { mongoose } = require('../db');
-const Schema = mongoose.Schema;
+const mongoose = require('mongoose');
 
-const AgentSchema = new Schema({
-  name: String,
-  producer: String,
-  agency_id: String,
-  csr: String
-}, { timestamps: true });
+const agentSchema = new mongoose.Schema({
+  agentName: { type: String, required: true }
+});
 
-module.exports = mongoose.model('Agent', AgentSchema);
+module.exports = mongoose.model('Agent', agentSchema);
